@@ -1528,6 +1528,157 @@
                 scroll-behavior: auto !important
             }
         }
+
+        /* ===== ALL-DEVICE RESPONSIVE LAYER ===== */
+        html { -webkit-text-size-adjust: 100%; text-size-adjust: 100% }
+        img, svg, canvas, video { max-width: 100% }
+        .top { padding-top: env(safe-area-inset-top, 0px) }
+        .w, .tb { padding-left: max(32px, env(safe-area-inset-left, 0px)); padding-right: max(32px, env(safe-area-inset-right, 0px)) }
+        .hero { height: max(700px, calc(100vh - 58px)); height: max(700px, calc(100dvh - 58px)) }
+        .hw h1, .hd h2, .lock h2, .cc .tm, .cn b { overflow-wrap: break-word }
+        .btn { text-align: center }
+        .hc { touch-action: manipulation }
+        .fm input, .fm select, .fm textarea { width: 100%; min-width: 0 }
+
+        /* Large screens / TVs */
+        @media (min-width: 1600px) {
+            body { font-size: 18px }
+            .w { max-width: 1400px }
+            .tb { max-width: 1500px }
+            .hw h1 { font-size: clamp(120px, 8vw, 190px) }
+            .hw .lead { max-width: 560px; font-size: 20px }
+        }
+
+        /* Small laptops / large tablets landscape */
+        @media (max-width: 1180px) {
+            .nv a { padding: 10px 8px; letter-spacing: 1.2px; font-size: 12px }
+            .tb { gap: 14px }
+            .ag { gap: 40px }
+            .cg, .lg { gap: 44px }
+            .hc { height: 380px }
+            .hf h3 { font-size: 34px }
+        }
+
+        /* Tablets */
+        @media (max-width: 980px) {
+            .tb { padding: 8px 22px; gap: 12px }
+            .top .logo img { height: 64px }
+            .nv { max-height: calc(100vh - 90px); max-height: calc(100dvh - 90px); overflow-y: auto }
+            .bg { width: 46px; height: 46px; display: grid; place-items: center }
+            .hero { height: max(640px, calc(100vh - 80px)); height: max(640px, calc(100dvh - 80px)) }
+            .hw { padding-top: clamp(96px, 14vh, 130px) }
+            .hw h1 { font-size: clamp(54px, 13vw, 120px) }
+            .hw .lead { max-width: 520px; font-size: 17px }
+            .hud { left: 12px; right: 12px; max-width: none; justify-content: space-between }
+            .hn { bottom: 16px; font-size: 12px; letter-spacing: 1.4px }
+            .eml { width: min(480px, 100%); margin: 0 auto }
+            .hc { height: 360px }
+            .hd { max-width: 100% }
+            .hd h2 { font-size: clamp(38px, 8vw, 64px) }
+            #dial, .sv { width: min(440px, 100%) }
+            .cc .tm { font-size: 64px }
+            .sk .s { position: absolute }
+            .sk { min-height: 500px }
+            .ft-main { grid-template-columns: 1fr 1fr }
+        }
+
+        /* Phones & small tablets */
+        @media (max-width: 700px) {
+            body { font-size: 16px }
+            section { padding: 60px 0 }
+            .w { padding-left: max(18px, env(safe-area-inset-left, 0px)); padding-right: max(18px, env(safe-area-inset-right, 0px)) }
+            .tb { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+            .top .logo img { height: 54px }
+            .nv { padding: 4px 18px 14px }
+            .hero { height: auto; min-height: 640px; min-height: max(640px, calc(100svh - 72px)) }
+            .hw { padding-top: 118px }
+            .hw h1 { font-size: clamp(50px, 17vw, 88px) }
+            .hw .lead { font-size: 16px; margin: 16px 0 20px; max-width: 100% }
+            .hw .row { gap: 10px }
+            .hw .row .btn { flex: 1 1 140px }
+            .hud { top: 10px; left: 10px; right: 10px; padding: 8px 10px; gap: 10px; flex-wrap: nowrap }
+            .hud small { font-size: 10px; letter-spacing: 1.4px }
+            .hud b { font-size: 22px }
+            .pips i { width: 11px }
+            .zm { gap: 5px; font-size: 12px }
+            .zm button { width: 36px; height: 36px }
+            .lk { padding: 8px 4px; font-size: 12px }
+            .hn { left: 14px; right: 14px; bottom: 14px; width: auto; transform: none; padding: 8px 12px; font-size: 11px; letter-spacing: 1px }
+            .hd { margin-bottom: 30px }
+            .hd h2 { font-size: clamp(34px, 11vw, 52px) }
+            .fact { padding: 20px 20px; min-height: 0 }
+            .fact h3 { font-size: 28px }
+            .ch { padding: 10px 14px; font-size: 12px; letter-spacing: 1px }
+            .hs { width: 36px; height: 36px; margin: -18px 0 0 -18px }
+            .pl2 { padding: 22px 18px; gap: 20px }
+            .cn b { font-size: 64px }
+            .cn { border-top: 1px solid var(--ln); padding-top: 14px }
+            .hg { grid-template-columns: 1fr; gap: 18px }
+            .hc { height: 340px }
+            .hf h3 { font-size: 34px }
+            .hb { padding: 24px 20px }
+            .hb h3 { font-size: 30px }
+            .cc { padding: 22px 18px }
+            .cc .tm { font-size: 52px }
+            .ctl .rw { grid-template-columns: 1fr }
+            .sw button { width: 42px; height: 42px }
+            .sv { border-width: 9px }
+            input[type=range] { height: 8px; min-height: 28px; background-clip: content-box; padding: 11px 0; box-sizing: content-box }
+            .sk { min-height: 0; height: auto }
+            .sk .s { position: relative; display: none; grid-template-columns: 1fr }
+            .sk .s.on { display: grid }
+            .sk .im { height: 170px }
+            .sk blockquote { padding: 22px 18px; font-size: 21px }
+            .sn button { width: 52px; height: 52px }
+            summary { font-size: 21px; gap: 12px; flex-wrap: wrap }
+            summary span { min-width: 0; width: 100% }
+            summary::after { position: absolute; right: 0 }
+            details { position: relative; padding: 18px 0 }
+            details p { margin-left: 0 }
+            .lock { padding: 40px 18px }
+            .lock>i:nth-child(3), .lock>i:nth-child(4) { display: none }
+            .fm { grid-template-columns: 1fr }
+            .fm input, .fm select, .fm textarea { font-size: 16px; padding: 14px }
+            .fm .btn { width: 100% }
+            .ft { padding: 54px 0 20px }
+            .ft-main { grid-template-columns: 1fr 1fr; gap: 32px 18px; padding-bottom: 40px }
+            .ft-brand, .ft-cta { grid-column: 1 / -1 }
+            .ft-brand p, .ft-cta p { max-width: 100% }
+            .ft-brand .ft-logo img { height: 64px }
+            .ft-cta h3 { font-size: 28px }
+            .ft-bottom { flex-direction: column; align-items: flex-start; gap: 10px; padding-bottom: env(safe-area-inset-bottom, 0px) }
+        }
+
+        /* Small phones */
+        @media (max-width: 380px) {
+            .hw h1 { font-size: 46px }
+            .hud { gap: 6px }
+            .zm button { width: 32px; height: 32px }
+            .hn { display: none }
+            .ft-main { grid-template-columns: 1fr }
+            .cc .tm { font-size: 44px }
+            .hd h2 { font-size: 32px }
+        }
+
+        /* Phones in landscape / short screens */
+        @media (max-height: 520px) and (orientation: landscape) {
+            .hero { height: auto; min-height: 520px }
+            .hw { padding-top: 90px }
+            .hw h1 { font-size: clamp(40px, 9vw, 70px) }
+            .hw .lead { margin: 10px 0 14px; font-size: 15px }
+            .hn { display: none }
+            .top .logo img { height: 44px }
+            .nv { max-height: calc(100vh - 70px); overflow-y: auto }
+        }
+
+        /* Touch devices: no hover-only affordances */
+        @media (hover: none) and (pointer: coarse) {
+            #sc { cursor: auto !important }
+            .btn, .ch, .nv a { min-height: 44px }
+            .hc:hover .hi { transform: none }
+            .hc.fp .hi { transform: rotateY(180deg) }
+            .ft-col a { padding: 4px 0 }
+        }
     </style>
 </head>
 
